@@ -23,6 +23,8 @@ npm run dev      # http://localhost:3000
 npm run build    # static site written to out/
 ```
 
+**GitHub Pages:** every push to `main` builds and deploys automatically (`.github/workflows/deploy.yml`). Live at https://masonkayneadams-stack.github.io/proamp-website/ until a custom domain is set (Settings → Pages → Custom domain); links adjust automatically.
+
 To publish on ordinary hosting, upload the **contents** of `out/` to the site's web root (e.g. `public_html`).
 
 ## Before public launch
