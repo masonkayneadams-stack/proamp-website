@@ -2,8 +2,8 @@ import { calculate, estimateNotes, type Answers } from './smoke-alarms/estimate'
 
 // Web3Forms access key (https://web3forms.com). It is designed to be public in
 // the browser; it only lets people send messages to the inbox it was created for.
-// Set NEXT_PUBLIC_WEB3FORMS_KEY at build time, or paste the key here.
-const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || '';
+// NEXT_PUBLIC_WEB3FORMS_KEY overrides it at build time if set.
+const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || 'edcdde6f-9517-4cf3-b99c-625ad63d22bf';
 
 const PHONE = '0401 881 025';
 
