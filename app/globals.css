@@ -42,3 +42,6 @@
 .quote-close{position:absolute;top:14px;right:14px;background:none;border:0;color:var(--ink);padding:8px;cursor:pointer;display:grid;place-items:center}
 .quote-close:hover{background:#0001}
 @media(max-width:760px){.quote-modal-card{padding:26px 18px}.quote-modal-card h3{font-size:23px}.quote-modal .fields{grid-template-columns:1fr}}
+/* Red smoke alarm illustration (product art) */
+.alarm-product-art{display:flex;align-items:center;justify-content:center;aspect-ratio:1.15;color:#d42a2a}.alarm-product-art svg{width:58%;height:auto}
+@media(max-width:760px){.alarm-product-art{aspect-ratio:1.5}.alarm-product-art svg{width:42%}}
