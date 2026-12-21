@@ -42,3 +42,10 @@
 .quote-close{position:absolute;top:14px;right:14px;background:none;border:0;color:var(--ink);padding:8px;cursor:pointer;display:grid;place-items:center}
 .quote-close:hover{background:#0001}
 @media(max-width:760px){.quote-modal-card{padding:26px 18px}.quote-modal-card h3{font-size:23px}.quote-modal .fields{grid-template-columns:1fr}}
+/* Homepage hero photo, call buttons */
+.premium .button.ghost{background:transparent;color:#fff;border:1px solid #ffffff70;gap:12px}
+.premium .cinematic h1{font-size:clamp(46px,5.4vw,80px);max-width:11em}
+.mobile-bar{display:none}
+@media(min-width:761px){.cinematic-image{left:auto;right:0;width:56%;object-position:center 55%}.cinematic{background:#061923}.cinematic-overlay{background:linear-gradient(90deg,#061923 44%,#061923b3 58%,#06192326 85%),linear-gradient(0deg,#061923cc,transparent 35%)}.cinematic-copy{max-width:900px}}
+@media(max-width:760px){.premium .cinematic h1{font-size:44px}.mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;bottom:12px;left:12px;right:12px;z-index:20}.premium .mobile-bar .button{padding:17px 10px;gap:10px;font-size:14px;box-shadow:0 4px 20px #0005}.premium .mobile-bar .call-now{background:#fff;color:#04222d}}
+@media(max-width:760px){.cinematic .ghost{display:none}.alarm-deadline>div{flex:1 1 calc(100% - 60px)}.alarm-deadline>a{font-size:14px;border-bottom:1px solid;padding-bottom:4px}}

@@ -1,3 +1,3 @@
 import Premium from '../premium';
-export const metadata={title:'Spaces & Inspiration | Proamp Electrical',description:'Explore residential, commercial and lighting service illustrations for your next electrical upgrade.'};
+export const metadata={title:'Our Electrical Work | Proamp Electrical',description:'Photos of Proamp lighting, ceiling fan, kitchen, bathroom and commercial electrical work.'};
 export default function Page(){return <Premium gallery/>}
