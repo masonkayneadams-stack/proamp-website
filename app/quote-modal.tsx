@@ -46,7 +46,6 @@ export default function QuoteModal({service='Smoke alarm quote request'}:{servic
      <label>Property suburb / postcode *<input name="suburb" autoComplete="address-level2" placeholder="e.g. Elanora 4221" required maxLength={200}/></label>
      <label>I’m a…<select name="role"><option>Homeowner</option><option>Landlord</option><option>Property manager</option><option>Tenant</option></select></label>
      <label>Bedrooms<select name="bedrooms" defaultValue="Not sure">{['Not sure','1','2','3','4','5+'].map(x=><option key={x}>{x}</option>)}</select></label>
-     <label className="full">Best time for a callback<select name="time"><option>Any time during business hours</option><option>Morning</option><option>Afternoon</option></select></label>
      <label className="full">Anything else? <span>(optional)</span><textarea name="notes" placeholder="e.g. number of levels, existing hardwired alarms, access notes." maxLength={1500} rows={2}/></label>
     </div>
     <label className="hp" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off"/></label>
